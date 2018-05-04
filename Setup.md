@@ -1,11 +1,12 @@
 Obtain the code
+* As root or sudo, run:
 ```bash
-git clone https://github.com/angela-d/devdom.git && cd devdom
+cd /tmp && wget https://github.com/angela-d/devdom/raw/master/devdom.deb
 ```
 
-Run Setup
+Install
 ```bash
-./devdom.sh setup
+apt update && apt install ./devdom.deb
 ```
 
-Devdom will provide prompts on what it's doing & will let you know when it needs your intervention.
+Devdom will provide prompts on what it's doing and will let you know when it needs your intervention.
