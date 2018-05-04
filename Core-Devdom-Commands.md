@@ -16,5 +16,5 @@ devdom hosts
 
 Removes all installed files and unsets the devdom function.
 ```bash
-devdom uninstall
+apt remove devdom
 ```
